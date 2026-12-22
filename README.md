@@ -17,14 +17,8 @@ Typed React 19 component library (Vite, Tailwind v4, TypeScript strict).
 | Tabs, TabList, Tab, TabPanel | TabsProps, TabListProps, TabProps | - |
 | Spinner | SpinnerProps | sm, md |
 
-## Polymorphic `as`
-TODO: explain in your own words.
 
 ## Type tests (src/type-tests.tsx)
 Invalid variant; invalid size; onRetry on info alert; Input without label; href on section Card; Tab without value; Select without getKey.
 
-## Who built what
-TODO: names and PR links. Note any help you received, as your course requires.
 
-## Live URL
-TODO
